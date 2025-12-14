@@ -1,0 +1,6 @@
+exemplo2.ipynb
+.venv/
+__pycache__/    
+*.pyc
+.env   
+executar.bat
